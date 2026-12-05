@@ -1,0 +1,16 @@
+Options -Indexes -MultiViews
+DirectoryIndex index.html
+RewriteEngine On
+
+# Redirect /index.html or /mbo/index.html to clean folder root
+RewriteCond %{THE_REQUEST} \s(/+(?:.*/)?)index\.html[\s?] [NC]
+RewriteRule ^ %1 [R=301,L]
+
+# Redirect /page.html or /mbo/page.html to clean extensionless URL
+RewriteCond %{THE_REQUEST} \s(/+.+?)\.html[\s?] [NC]
+RewriteRule ^ %1 [R=301,L]
+
+# Internally resolve clean extensionless URLs to .html files
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.+?)/?$ $1.html [L]

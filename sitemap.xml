@@ -6,32 +6,47 @@
         <priority>1.0</priority>
     </url>
     <url>
-        <loc>https://www.mymbo.org/afinitti.html</loc>
+        <loc>https://www.mymbo.org/iwedu</loc>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
-        <loc>https://www.mymbo.org/iwedu.html</loc>
+        <loc>https://www.mymbo.org/afinitti</loc>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
-        <loc>https://www.mymbo.org/infix.html</loc>
+        <loc>https://www.mymbo.org/infix</loc>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
-        <loc>https://www.mymbo.org/academy.html</loc>
+        <loc>https://www.mymbo.org/tjobs</loc>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
-        <loc>https://www.mymbo.org/epreps.html</loc>
+        <loc>https://www.mymbo.org/tutora</loc>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
-        <loc>https://www.mymbo.org/services.html</loc>
+        <loc>https://www.mymbo.org/academy</loc>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://www.mymbo.org/epreps</loc>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://www.mymbo.org/plagiarism</loc>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://www.mymbo.org/services</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
